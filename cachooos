@@ -1,0 +1,26 @@
+<script>
+
+/* contador */
+
+var dataInicio = new Date("Mar 12, 2020 00:00:00").getTime();
+
+setInterval(function(){
+
+var agora = new Date().getTime();
+var tempo = agora - dataInicio;
+
+var anos = Math.floor(tempo / (1000 * 60 * 60 * 24 * 365));
+var horas = Math.floor((tempo % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+var minutos = Math.floor((tempo % (1000 * 60 * 60)) / (1000 * 60));
+var segundos = Math.floor((tempo % (1000 * 60)) / 1000);
+
+document.getElementById("contador").innerHTML =
+"Estamos juntos há:<br>" +
+anos + " anos ❤️<br>" +
+horas + " horas " +
+minutos + " minutos " +
+segundos + " segundos";
+
+},1000);
+
+</script>
